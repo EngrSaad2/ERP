@@ -1,0 +1,51 @@
+HTTP Code: 200
+Prompt: Please analyze the following business data and give me only insights (no chart JSON needed).
+
+Generate a sales and stock summary report with table format for the last 30 days.
+
+📊 **Sales Summary** (2025-06-01 to 2025-07-31):
+
+📦 **Purchase Summary** (2025-06-01 to 2025-07-31):
+Date: 2025-06-23, Product Name: Asus X-1501/123456789  TEST, Qty: 49.00, Cost: 1843000.00 BDT
+Date: 2025-06-30, Product Name: Asus X-1501/123456789  TEST, Qty: 10.00, Cost: 380000.00 BDT
+Date: 2025-07-07, Product Name: Gear Band 0098, Qty: 1.00, Cost: 15.45 BDT
+
+✅ Table summary requested. Please analyze the above sales, purchase, stock, return summaries and provide your response in a clean table format with clear headings and data. Respond only with the table (either in markdown or JSON with headers and rows).
+
+Response:
+{
+  "id": "chatcmpl-Br3oDv8jRSaLuo24VNMvy45NTHuCw",
+  "object": "chat.completion",
+  "created": 1751985725,
+  "model": "gpt-3.5-turbo-0125",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "| Date       | Product Name                  | Type    | Qty    | Amount (BDT) |\n|------------|-------------------------------|---------|--------|--------------|\n| 2025-06-23 | Asus X-1501/123456789 TEST    | Purchase| 49.00  | 1,843,000.00 |\n| 2025-06-30 | Asus X-1501/123456789 TEST    | Purchase| 10.00  |   380,000.00 |\n| 2025-07-07 | Gear Band 0098                | Purchase| 1.00   |        15.45 |\n",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 266,
+    "completion_tokens": 137,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
